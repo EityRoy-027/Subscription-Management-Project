@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<link rel="stylesheet" href="index.css">
+<body>
+<div id="maincontainer">
+
+<div id="containertop">
+
+<h2>Subscription Management</h2>
+<p>Manage your plan, usage, and billing information</p>
+
+
+ <div id="alert">
+   <p> <span>⚠️ Usage Alert:</span>You've used 87.5% of your API call limit. Consider upgrading to avoid service interruption.</p>
+ </div> 
+
+<div id="containertopbox">
+
+  <div class="topleft">
+
+<div class="current">
+    <p>Current Plan</p>
+    <div class="currentbut">ACTIVE</div>
+</div>
+
+<div class="pro">
+    <h2>Pro Plan</h2>
+    <p id="p1"> $49/month</p>
+</div>
+
+<div class="currentdate">
+
+    <div class="datetitle">
+        <p id="p1">Renewal Date:</p>
+        <p id="p2">Billing Period</p>
+        <p id="p3">Payment Method</p>
+    </div>
+
+    <div class="dates">
+        <p id="p1">February 15, 2026</p>
+        <p id="p2">Monthly</p>
+        <p id="p3">•••• 4242</p>
+    </div>
+
+</div>
+
+  </div>
+
+
+<div class="topright">
+    <h4>Usage This Month</h4>
+
+  <div class="toprightbox">
+ 
+
+
+<div class="api">
+    <p id="p1">API Calls</p>
+    <p id="p2">87,500 / 100,000</p>
+</div>
+
+<div class="apislider">
+<div id="apislide"></div>
+</div>
+
+<div class="api">
+    <p id="p1">Team Seats</p>
+    <p id="p2">8 / 10</p>
+</div>
+
+<div class="apislider">
+<div id="apislide"></div>
+</div>
+
+<div class="api">
+    <p id="p1">Storage</p>
+    <p id="p2">245 GB / 500 GB</p>
+</div>
+
+<div class="apislider">
+<div id="apislide"></div>
+</div>
+
+<div class="apibut">
+    <button id="upgrade">Upgrade Plan</button>
+</div>
+
+</div>
+</div>
+</div>
+</div>
+
+
+
+<div id="containerdown">
+<h4>Available Plans</h4>
+<div id="containerdownbox">
+
+<div class="starter">
+
+<h3>Starter</h3>
+<h1>$19</h1>
+<p id="monthp">per month</p>
+
+<div class="allp">
+    <p>25,000 API calls/month</p>
+<p>3 team seats</p>
+<p>100 GB storage</p>
+<p>Email support</p>
+</div>
+
+<div class="planbut">
+    <button id="downgrade">Downgrade</button>
+</div>
+</div>
+
+<div class="starterpro">
+
+    <div id="prochild">
+    Current Plan
+    </div>
+<h3>Pro</h3>
+<h1>$49</h1>
+<p id="monthp">per month</p>
+<div class="allp">
+    <p>100,000 API calls/month</p>
+<p>10 team seats</p>
+<p>150 GB storage</p>
+<p>Priority support</p>
+<p>Advanced analytics</p>
+</div>
+
+<div class="planbut">
+    <button id="currentplan">current Plan</button>
+</div>
+</div>
+
+<div class="starter">
+
+<h3>Enterpriser</h3>
+<h1>$199</h1>
+<p id="monthp">per month</p>
+<div class="allp">
+    <p>Unlimited API calls</p>
+<p>Unlimited seats</p>
+<p>2 TB storage</p>
+<p>24/7 phone support</p>
+<p>Custom integrations</p>
+<p>SLA guarantee</p>
+</div>
+<div class="planbut">
+    <button id="upgrade">Upgrade</button>
+</div>
+</div>
+
+</div>
+
+
+</div>
+
+
+<div class="invoice">
+  <h4>  Recent Invoice</h4>
+<div class="invoicehead">
+    <h6>INVOICE #</h6>
+    <h6>DATE </h6>
+    <h6>AMOUNT</h6>
+    <h6>STATUS</h6>
+    <h6>ACTION</h6>
+</div>   
+<div class="invoicebox">
+
+
+ 
+
+    <div class="invoicetitle">
+  <p>INV-2026-001:</p>
+  <p>INV-2025-012</p>
+  <p>INV-2025-011</p>
+  <p>INV-2025-010</p>
+  <p>INV-2025-009</p>
+    </div>
+
+    <div class="invoicedate">
+   <p>Jan 15, 2026</p>
+   <p>Dec 15, 2025</p>
+   <p>Nov 15, 2025</p>
+   <p>Oct 15, 2025</p>
+   <p>Sep 15, 2025</p>
+    </div>
+
+<div class="invoiceamount">
+    <p>$49.00</p>
+    <p>$49.00</p>
+    <p>$49.00</p>
+    <p>$49.00</p>
+    <p>$19.00</p>
+</div>
+
+<div class="invoicestatus">
+    <div class="status">PAID</div>
+    <div class="status">PAID</div>
+    <div class="status">PAID</div>
+    <div class="status">PAID</div>
+    <div class="status">PAID</div>
+</div>
+
+<div class="invoicedownload">
+    <p>Download PDF</p>
+    <p>Download PDF</p>
+    <p>Download PDF</p>
+    <p>Download PDF</p>
+    <p>Download PDF</p>
+</div>
+
+</div>
+
+</div>
+
+
+<div class="invoice2">
+  <h4> Billing History</h4>
+<div class="invoicehead">
+    <h6>DATE</h6>
+    <h6>DESCRIPTION </h6>
+    <h6>AMOUNT</h6>
+    <h6>PAYMENT METHOD</h6>
+   
+</div>   
+<div class="invoicebox">
+
+
+ 
+
+    <div class="invoicetitle">
+  <p>Jan 15, 2026</p>
+   <p>Dec 15, 2025</p>
+   <p>Nov 15, 2025</p>
+   <p>Oct 15, 2025</p>
+   <p>Sep 15, 2025</p>
+   <p>Jan 15, 2026</p>
+  
+    </div>
+
+    <div class="invoicedate">
+   <p>Pro Plan - Monthly subscription</p>
+   <p>Pro Plan - Monthly subscription</p>
+   <p>Additional storage (100 GB)</p>
+   <p>Pro Plan - Monthly subscription</p>
+   <p>Pro Plan - Monthly subscription</p>
+   <p>Starter Plan - Monthly subscription</p>
+    </div>
+
+<div class="invoiceamount">
+    <p>$49.00</p>
+    <p>$49.00</p>
+    <p>$49.00</p>
+    <p>$49.00</p>
+    <p>$19.00</p>
+    <p>$10.00</p>
+</div>
+
+
+<div class="invoicevisa">
+    <p>Visa •••• 4242</p>
+    <p>Visa •••• 4242</p>
+    <p>Visa •••• 4242</p>
+    <p>Visa •••• 4242</p>
+   <p>Visa •••• 4242</p>
+   <p>Visa •••• 4242</p>
+</div>
+
+</div>
+
+</div>
+
+
+
+
+
+ 
+
+
+
+</div> 
+    
+
+
+
+<script src=""></script>    
+</body>
+</html>
